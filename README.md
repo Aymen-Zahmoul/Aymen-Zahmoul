@@ -1,206 +1,124 @@
-&#x20;\<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:080A12,40:15102D,75:31205C,100:00E5FF&height=220&section=header&text=AYMEN%20ZAHMOUL&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20THE%20DIGITAL%20FRONTIER&descSize=13&descColor=00E5FF&descAlignY=58&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:080A12,40:15102D,75:31205C,100:00E5FF\&height=220\&section=header\&text=AYMEN%20ZAHMOUL\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=ENGINEERING%20THE%20DIGITAL%20FRONTIER\&descSize=13\&descColor=00E5FF\&descAlignY=58\&animation=twinkling)"/>
+<div align="center">
 
-\<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A12,50:24104A,100:00E5FF&height=200&section=header&text=AYMEN%20ZAHMOUL&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=twinkling"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=CYBERSECURITY+%2F+CLOUD+ENGINEERING;SOFTWARE+DEVELOPMENT+%2F+AI+AGENTS;NETWORKING+%2F+INFRASTRUCTURE;BREAK+ASSUMPTIONS.+BUILD+SYSTEMS](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=17\&duration=2500\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=700\&lines=CYBERSECURITY+%2F+CLOUD+ENGINEERING;SOFTWARE+DEVELOPMENT+%2F+AI+AGENTS;NETWORKING+%2F+INFRASTRUCTURE;BREAK+ASSUMPTIONS.+BUILD+SYSTEMS)." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=CYBERSECURITY+%2F+CLOUD+ENGINEERING;SOFTWARE+DEVELOPMENT+%2F+AI+AGENTS;NETWORKING+%2F+INFRASTRUCTURE;BREAK+ASSUMPTIONS.+BUILD+SYSTEMS."/>
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/STATUS-LEARNING%20%7C%20BUILDING%20%7C%20SECURING-00E5FF?style=for-the-badge&labelColor=080A12](https://img.shields.io/badge/STATUS-LEARNING%20%7C%20BUILDING%20%7C%20SECURING-00E5FF?style=for-the-badge\&labelColor=080A12)"/> \<img src="[https://img.shields.io/badge/BASED_IN-TUNISIA-A855F7?style=for-the-badge&labelColor=080A12](https://img.shields.io/badge/BASED_IN-TUNISIA-A855F7?style=for-the-badge\&labelColor=080A12)"/>
+<img src="https://img.shields.io/badge/CYBERSECURITY-00E5FF?style=for-the-badge&labelColor=080A12"/>
+<img src="https://img.shields.io/badge/CLOUD-A855F7?style=for-the-badge&labelColor=080A12"/>
+<img src="https://img.shields.io/badge/AI%20%26%20MCP-FF2E88?style=for-the-badge&labelColor=080A12"/>
 
-\<br/>\<br/>
-
-[GitHub](https://github.com/Aymen-Zahmoul)   ◈   [Repositories](https://github.com/Aymen-Zahmoul?tab=repositories)
-
-\</div>
+</div>
 
 ---
 
-\<h2 align="center">◈ 01 — SYSTEM PROFILE\</h2>
+<h2 align="center">01 / WHO AM I</h2>
 
-```yaml
-identity:
-  name: Aymen Zahmoul
-  role: Computer Engineering Student
-  specialization:
-    - Cybersecurity
-    - Cloud Computing
+Computer Engineering student specializing in **Cybersecurity & Cloud Computing**.
 
-interests:
-  - Software Engineering
-  - Infrastructure Security
-  - AI Agents & LLM Systems
-  - Model Context Protocol (MCP)
-  - Networking & Linux
+Interested in software engineering, network infrastructure, AI agents, LLMs, MCP and building practical security tools.
 
-philosophy: "Break assumptions. Build systems."
-```
+I enjoy understanding systems from the inside out: how they're built, how they communicate, and how to secure them.
 
-I'm a Computer Engineering student focused on **Cybersecurity and Cloud Computing**, with a strong interest in software engineering, infrastructure, and AI-powered systems.
-
-I enjoy moving between different layers of technology: writing software, understanding networks, securing infrastructure, and building tools that solve real problems.
-
-My approach is simple: understand the fundamentals, experiment, build, and keep improving.
+> Break assumptions. Build systems.
 
 ---
 
-\<h2 align="center">◈ 02 — TECHNICAL ARSENAL\</h2>
+<h2 align="center">02 / TECH STACK</h2>
 
-\<h3 align="center">PROGRAMMING LANGUAGES\</h3>
+<div align="center">
 
-\<div align="center">
+**PROGRAMMING**
 
-\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,sql&theme=dark](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,sql\&theme=dark)"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,sql&theme=dark"/>
 
-\</div>
+**FRONTEND & DEVELOPMENT**
 
-\<h3 align="center">DEVELOPMENT & FRAMEWORKS\</h3>
+<img src="https://skillicons.dev/icons?i=react,html,css,git,github,vscode&theme=dark"/>
 
-\<div align="center">
+**SYSTEMS & INFRASTRUCTURE**
 
-\<img src="[https://skillicons.dev/icons?i=react,html,css,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=react,html,css,git,github,vscode\&theme=dark)"/>
+<img src="https://skillicons.dev/icons?i=linux,docker,bash&theme=dark"/>
 
-\</div>
-
-\<h3 align="center">SYSTEMS & INFRASTRUCTURE\</h3>
-
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=linux,docker,bash&theme=dark](https://skillicons.dev/icons?i=linux,docker,bash\&theme=dark)"/>
-
-\</div>
-
-\<h3 align="center">SPECIALIZED AREAS\</h3>
-
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/MCP-Model%20Context%20Protocol-00E5FF?style=for-the-badge&labelColor=10101A](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-00E5FF?style=for-the-badge\&labelColor=10101A)"/> \<img src="[https://img.shields.io/badge/AI-Agents%20%26%20LLMs-A855F7?style=for-the-badge&labelColor=10101A](https://img.shields.io/badge/AI-Agents%20%26%20LLMs-A855F7?style=for-the-badge\&labelColor=10101A)"/> \<img src="[https://img.shields.io/badge/NETWORKING-Infrastructure-00E5FF?style=for-the-badge&labelColor=10101A](https://img.shields.io/badge/NETWORKING-Infrastructure-00E5FF?style=for-the-badge\&labelColor=10101A)"/> \<img src="[https://img.shields.io/badge/CYBERSECURITY-Defensive%20Security-FF2E88?style=for-the-badge&labelColor=10101A](https://img.shields.io/badge/CYBERSECURITY-Defensive%20Security-FF2E88?style=for-the-badge\&labelColor=10101A)"/>
-
-\</div>
+</div>
 
 ---
 
-\<h2 align="center">◈ 03 — CERTIFICATION RECORD\</h2>
+<h2 align="center">03 / CERTIFICATIONS</h2>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/CISCO-CCNA%201-00ADEF?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/CISCO-CCNA%201-00ADEF?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/CISCO-CCNA%202-00ADEF?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/CISCO-CCNA%202-00ADEF?style=for-the-badge\&logo=cisco\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/CISCO-CCNA%201-00ADEF?style=for-the-badge&logo=cisco"/>
+<img src="https://img.shields.io/badge/CISCO-CCNA%202-00ADEF?style=for-the-badge&logo=cisco"/>
+<img src="https://img.shields.io/badge/FORTINET-NSE%201-EE3124?style=for-the-badge&logo=fortinet"/>
 
-\<br/>\<br/>
-
-\<img src="[https://img.shields.io/badge/FORTINET-NSE%201-EE3124?style=for-the-badge&logo=fortinet&logoColor=white](https://img.shields.io/badge/FORTINET-NSE%201-EE3124?style=for-the-badge\&logo=fortinet\&logoColor=white)"/>
-
-\</div>
+</div>
 
 ---
 
-\<h2 align="center">◈ 04 — FEATURED OPERATIONS\</h2>
+<h2 align="center">04 / FEATURED PROJECTS</h2>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Aymen-Zahmoul/docksentry](https://github.com/Aymen-Zahmoul/docksentry)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul&repo=docksentry&theme=transparent&hide_border=true&title_color=00E5FF&text_color=C9D1D9&icon_color=A855F7](https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul\&repo=docksentry\&theme=transparent\&hide_border=true\&title_color=00E5FF\&text_color=C9D1D9\&icon_color=A855F7)"/> \</a>
+<a href="https://github.com/Aymen-Zahmoul/docksentry">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul&repo=docksentry&theme=transparent&hide_border=true&title_color=00E5FF"/>
+</a>
 
-\<a href="[https://github.com/Aymen-Zahmoul/AegisAi](https://github.com/Aymen-Zahmoul/AegisAi)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul&repo=AegisAi&theme=transparent&hide_border=true&title_color=00E5FF&text_color=C9D1D9&icon_color=A855F7](https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul\&repo=AegisAi\&theme=transparent\&hide_border=true\&title_color=00E5FF\&text_color=C9D1D9\&icon_color=A855F7)"/> \</a>
+<a href="https://github.com/Aymen-Zahmoul/AegisAi">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul&repo=AegisAi&theme=transparent&hide_border=true&title_color=A855F7"/>
+</a>
 
-\<a href="[https://github.com/Aymen-Zahmoul/google-classroom-mcp](https://github.com/Aymen-Zahmoul/google-classroom-mcp)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul&repo=google-classroom-mcp&theme=transparent&hide_border=true&title_color=00E5FF&text_color=C9D1D9&icon_color=A855F7](https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul\&repo=google-classroom-mcp\&theme=transparent\&hide_border=true\&title_color=00E5FF\&text_color=C9D1D9\&icon_color=A855F7)"/> \</a>
+<a href="https://github.com/Aymen-Zahmoul/google-classroom-mcp">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul&repo=google-classroom-mcp&theme=transparent&hide_border=true&title_color=FF2E88"/>
+</a>
 
-\</div>
+</div>
 
-### `01 / DOCKSENTRY`
+**DOCKSENTRY** — Docker security auditing, configuration analysis and security reporting.
 
-**Container Security · Docker · DevSecOps**
+**AEGISAI** — Local AI-powered infrastructure security assessment with evidence-backed findings.
 
-An open-source Docker security auditing platform.
-
-- Audits Dockerfiles, Compose configurations and running containers.
-- Detects insecure configurations and privilege-related risks.
-- Uses CIS Docker Benchmark-inspired checks.
-- Generates SARIF, Markdown and JSON reports.
-
-[EXPLORE DOCKSENTRY →](https://github.com/Aymen-Zahmoul/docksentry)
-
-### `02 / AEGISAI`
-
-**Local AI · Infrastructure Security · Python**
-
-An AI-powered infrastructure security assessment tool built around local models.
-
-- Uses Ollama for local AI inference.
-- Deterministic security rules generate evidence-backed findings.
-- AI helps prioritize, correlate and explain findings.
-- Supports Docker, Compose, live containers and SARIF.
-- Read-only assessment architecture.
-
-[EXPLORE AEGISAI →](https://github.com/Aymen-Zahmoul/AegisAi)
-
-### `03 / GOOGLE CLASSROOM MCP`
-
-**AI Agents · MCP · Python · Google APIs**
-
-An MCP server connecting AI assistants to Google Classroom.
-
-- Read-only access to classroom information.
-- Retrieves courses, assignments and deadlines.
-- Accesses learning materials and announcements.
-- Supports document reading and AI-assisted academic workflows.
-
-[EXPLORE GOOGLE CLASSROOM MCP →](https://github.com/Aymen-Zahmoul/google-classroom-mcp)
+**GOOGLE CLASSROOM MCP** — MCP integration connecting AI assistants with Google Classroom.
 
 ---
 
-\<h2 align="center">◈ 05 — GITHUB TELEMETRY\</h2>
+<h2 align="center">05 / GITHUB TELEMETRY</h2>
 
-\<div align="center">
+<div align="center">
 
-\<img width="95%" src="[https://github-readme-stats.vercel.app/api?username=Aymen-Zahmoul&show_icons=true&hide_border=true&bg_color=080A12&title_color=00E5FF&text_color=C9D1D9&icon_color=A855F7&ring_color=FF2E88&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Aymen-Zahmoul\&show_icons=true\&hide_border=true\&bg_color=080A12\&title_color=00E5FF\&text_color=C9D1D9\&icon_color=A855F7\&ring_color=FF2E88\&rank_icon=github)"/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Aymen-Zahmoul&show_icons=true&hide_border=true&bg_color=080A12&title_color=00E5FF&text_color=FFFFFF&icon_color=A855F7"/>
 
-\<br/>
+<br/>
 
-\<img width="95%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Aymen-Zahmoul&layout=compact&hide_border=true&bg_color=080A12&title_color=00E5FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Aymen-Zahmoul\&layout=compact\&hide_border=true\&bg_color=080A12\&title_color=00E5FF\&text_color=C9D1D9)"/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aymen-Zahmoul&layout=compact&hide_border=true&bg_color=080A12&title_color=00E5FF&text_color=FFFFFF"/>
 
-\<br/>
+<br/>
 
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Aymen-Zahmoul&bg_color=080A12&color=00E5FF&line=A855F7&point=FF2E88&area=true&hide_border=true&custom_title=CONTRIBUTION%20MATRIX](https://github-readme-activity-graph.vercel.app/graph?username=Aymen-Zahmoul\&bg_color=080A12\&color=00E5FF\&line=A855F7\&point=FF2E88\&area=true\&hide_border=true\&custom_title=CONTRIBUTION%20MATRIX)"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aymen-Zahmoul&bg_color=080A12&color=00E5FF&line=A855F7&point=FF2E88&area=true&hide_border=true"/>
 
-\</div>
+</div>
 
 ---
 
-\<h2 align="center">◈ 06 — CURRENT DIRECTIVES\</h2>
+<h2 align="center">06 / CURRENTLY EXPLORING</h2>
 
 ```text
-[01] Deepening cybersecurity and cloud engineering foundations
-[02] Exploring AI agents and MCP architecture
-[03] Building practical infrastructure security tools
-[04] Expanding Linux, Docker and networking knowledge
-[05] Engineering software with strong architectural foundations
+> Cloud Infrastructure & Security
+> AI Agents & MCP Architecture
+> Linux & Containerization
+> Cybersecurity Tool Development
+> Software Architecture
 ```
 
 ---
 
-\<h2 align="center">◈ 07 — ESTABLISH CONNECTION\</h2>
+<div align="center">
 
-\<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=THINK+BEYOND+LIMITS.;BUILD+WITH+PURPOSE.;SECURE+BY+DESIGN."/>
 
-\<a href="[https://github.com/Aymen-Zahmoul](https://github.com/Aymen-Zahmoul)">
-\<img src="[https://img.shields.io/badge/GITHUB-Explore%20my%20work-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=080A12](https://img.shields.io/badge/GITHUB-Explore%20my%20work-00E5FF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=080A12)"/>
-\</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:24104A,100:080A12&height=110&section=footer"/>
 
-\<br/>\<br/>
-
-\<a href="[https://github.com/Aymen-Zahmoul?tab=repositories](https://github.com/Aymen-Zahmoul?tab=repositories)">
-\<img src="[https://img.shields.io/badge/REPOSITORIES-View%20all%20projects-A855F7?style=for-the-badge&labelColor=080A12](https://img.shields.io/badge/REPOSITORIES-View%20all%20projects-A855F7?style=for-the-badge\&labelColor=080A12)"/>
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,40:31205C,100:080A12&height=130&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:00E5FF,40:31205C,100:080A12\&height=130\&section=footer\&animation=twinkling)"/>
-
-**THINK BEYOND LIMITS. BUILD WITH PURPOSE. SECURE BY DESIGN.**
-
-\<sub>© Aymen Zahmoul · ENGINEERING THE DIGITAL FRONTIER\</sub>
-
-\</div>
+</div>
