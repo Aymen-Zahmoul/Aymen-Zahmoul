@@ -1,35 +1,26 @@
- <div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:080A12,45:101B35,100:17112B&text=AYMEN%20ZAHMOUL&fontColor=00E5FF&fontSize=58&fontAlignY=43&fontFamily=Monoton&desc=COMPUTER%20ENGINEERING%20%2F%20CYBERSECURITY%20%2F%20CLOUD&descSize=13&descAlignY=66&animation=fadeIn" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=250&color=0:080A12,45:101B35,100:17112B&text=AYMEN%20ZAHMOUL&fontColor=00E5FF&fontSize=64&fontAlignY=43&fontFamily=Monoton&desc=COMPUTER%20ENGINEERING%20%2F%20CYBERSECURITY%20%2F%20CLOUD&descSize=13&descAlignY=68&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=250\&color=0:080A12,45:101B35,100:17112B\&text=AYMEN%20ZAHMOUL\&fontColor=00E5FF\&fontSize=64\&fontAlignY=43\&fontFamily=Monoton\&desc=COMPUTER%20ENGINEERING%20%2F%20CYBERSECURITY%20%2F%20CLOUD\&descSize=13\&descAlignY=68\&animation=fadeIn)" />
 
-<br/>
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1200&color=00E5FF&center=true&vCenter=true&repeat=true&width=700&height=35&lines=Building+things+worth+understanding.;Security+is+a+property+of+the+whole+system.;Exploring+the+space+between+software+and+infrastructure.;Curiosity%2C+engineering%2C+and+continuous+iteration." alt="Introduction" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1200&color=00E5FF&center=true&vCenter=true&repeat=true&width=700&height=40&lines=Building+things+worth+understanding.;Security+is+a+property+of+the+whole+system.;Exploring+the+space+between+software+and+infrastructure.;Curiosity%2C+engineering%2C+and+continuous+iteration](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=400\&size=14\&duration=3500\&pause=1200\&color=00E5FF\&center=true\&vCenter=true\&repeat=true\&width=700\&height=40\&lines=Building+things+worth+understanding.;Security+is+a+property+of+the+whole+system.;Exploring+the+space+between+software+and+infrastructure.;Curiosity%2C+engineering%2C+and+continuous+iteration)." alt="Introduction" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<a href="https://github.com/Aymen-Zahmoul">
-<img src="https://img.shields.io/badge/GITHUB-080A12?style=flat-square&logo=github&logoColor=00E5FF" />
-</a>
-<img src="https://img.shields.io/badge/CYBERSECURITY-080A12?style=flat-square&logo=protonvpn&logoColor=00E5FF" />
-<img src="https://img.shields.io/badge/CLOUD-080A12?style=flat-square&logo=icloud&logoColor=A855F7" />
-<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-080A12?style=flat-square&logo=openai&logoColor=A855F7" />
+\<img src="[https://img.shields.io/badge/GITHUB-080A12?style=for-the-badge&logo=github&logoColor=00E5FF](https://img.shields.io/badge/GITHUB-080A12?style=for-the-badge\&logo=github\&logoColor=00E5FF)" /> \<img src="[https://img.shields.io/badge/CYBERSECURITY-080A12?style=for-the-badge&logo=protonvpn&logoColor=00E5FF](https://img.shields.io/badge/CYBERSECURITY-080A12?style=for-the-badge\&logo=protonvpn\&logoColor=00E5FF)" /> \<img src="[https://img.shields.io/badge/CLOUD-080A12?style=for-the-badge&logo=icloud&logoColor=A855F7](https://img.shields.io/badge/CLOUD-080A12?style=for-the-badge\&logo=icloud\&logoColor=A855F7)" /> \<img src="[https://img.shields.io/badge/AI-080A12?style=for-the-badge&logo=openai&logoColor=A855F7](https://img.shields.io/badge/AI-080A12?style=for-the-badge\&logo=openai\&logoColor=A855F7)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<sub>COMPUTER ENGINEERING STUDENT · ENICARTHAGE · TUNISIA</sub>
+`COMPUTER ENGINEERING STUDENT`  ·  `ENICARTHAGE`  ·  `TUNISIA`
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
-  
-<sub>01 &nbsp; / &nbsp; PROFILE</sub>
+\<h2 align="left">\<code>01 / PROFILE\</code>\</h2>
 
 # A little about what I do.
-
-</div>
 
 I'm a computer engineering student at **ENICarthage**, specializing in **cybersecurity and cloud computing**.
 
@@ -39,51 +30,42 @@ I enjoy moving between different layers of a system — understanding how someth
 
 I don't particularly enjoy learning technologies just to collect them. I'd rather understand the underlying concepts, build something with them, and find out where the difficult parts actually are.
 
-Currently interested in:
+### CURRENT AREAS OF INTEREST
 
-- Infrastructure and cloud security.
-- Linux, networking, containers, and system architecture.
-- Security assessment and automation.
-- Local AI, LLM foundations, and AI agents.
-- Building practical developer and security tools.
+|  01 | Infrastructure and cloud security                      |
+| :-: | :----------------------------------------------------- |
+|  02 | Linux, networking, containers, and system architecture |
+|  03 | Security assessment and automation                     |
+|  04 | Local AI, LLM foundations, and AI agents               |
+|  05 | Building practical developer and security tools        |
 
 ---
 
-<div align="center">
-
-<sub>02 &nbsp; / &nbsp; TECHNICAL LANDSCAPE</sub>
+\<h2 align="left">\<code>02 / TECHNICAL LANDSCAPE\</code>\</h2>
 
 # Tools, languages & technologies.
 
-</div>
-
 I work across several areas of software engineering and infrastructure. The following represents technologies I've studied, used, or experimented with — not a claim of equal proficiency in everything.
 
-### Programming languages
+### `01` — PROGRAMMING LANGUAGES
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts&theme=dark" />
-</p>
+\<div align="left"> \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,ts&theme=dark](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts\&theme=dark)" /> \</div>
 
-`C` · `C++` · `Java` · `Python` · `JavaScript` · `TypeScript` · `SQL`
+`C`   `C++`   `Java`   `Python`   `JavaScript`   `TypeScript`   `SQL`
 
-### Development & software engineering
+### `02` — DEVELOPMENT & SOFTWARE ENGINEERING
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,git,github,vscode&theme=dark" />
-</p>
+\<div align="left"> \<img src="[https://skillicons.dev/icons?i=react,html,css,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=react,html,css,git,github,vscode\&theme=dark)" /> \</div>
 
-`React` · `HTML` · `CSS` · `Git` · `GitHub`
+`React`   `HTML`   `CSS`   `Git`   `GitHub`
 
-### Systems & infrastructure
+### `03` — SYSTEMS & INFRASTRUCTURE
 
-<p>
-<img src="https://skillicons.dev/icons?i=linux,docker,bash&theme=dark" />
-</p>
+\<div align="left"> \<img src="[https://skillicons.dev/icons?i=linux,docker,bash&theme=dark](https://skillicons.dev/icons?i=linux,docker,bash\&theme=dark)" /> \</div>
 
-`Linux` · `Docker` · `Bash` · `Networking` · `Containerization`
+`Linux`   `Docker`   `Bash`   `Networking`   `Containerization`
 
-### Cybersecurity & networking
+### `04` — CYBERSECURITY & NETWORKING
 
 - Network fundamentals and Cisco networking.
 - Linux system administration and permissions.
@@ -91,7 +73,7 @@ I work across several areas of software engineering and infrastructure. The foll
 - Security analysis and evidence-based findings.
 - Practical exploration of infrastructure security.
 
-### Artificial intelligence
+### `05` — ARTIFICIAL INTELLIGENCE
 
 - Large language model foundations.
 - Local model experimentation with Ollama.
@@ -101,21 +83,19 @@ I work across several areas of software engineering and infrastructure. The foll
 
 ---
 
-<div align="center">
-
-<sub>03 &nbsp; / &nbsp; SELECTED WORK</sub>
+\<h2 align="left">\<code>03 / SELECTED WORK\</code>\</h2>
 
 # Things I've built.
 
 A selection of projects where I've been exploring the intersection of software engineering, security, infrastructure, and AI.
 
-</div>
+\<table>
+\<tr>
+\<td width="60%" valign="top">
 
-<table>
-<tr>
-<td width="60%" valign="top">
+\<sub>01   /   CONTAINER SECURITY\</sub>
 
-### 01 / DockSentry
+# DockSentry
 
 **Docker security assessment**
 
@@ -123,30 +103,28 @@ A project focused on examining Docker configurations and identifying potential s
 
 The idea is to make infrastructure security checks more accessible through structured analysis, rule-based assessment, and machine-readable reporting.
 
-**Focus areas**
+**FOCUS AREAS**
 
 `Docker` `Security` `Configuration Analysis` `SARIF`
 
-<br/>
+\<br/>
 
-<a href="https://github.com/Aymen-Zahmoul/docksentry">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00E5FF?style=flat-square&logo=github&logoColor=080A12" />
-</a>
+\<a href="[https://github.com/Aymen-Zahmoul/docksentry](https://github.com/Aymen-Zahmoul/docksentry)">\<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=080A12](https://img.shields.io/badge/EXPLORE_PROJECT-00E5FF?style=for-the-badge\&logo=github\&logoColor=080A12)" />\</a>
 
-</td>
-<td width="40%" valign="middle" align="center">
+\</td> \<td width="40%" valign="middle" align="center">
 
-<img src="https://skillicons.dev/icons?i=docker,linux&theme=dark" width="150"/>
+\<img src="[https://skillicons.dev/icons?i=docker,linux&theme=dark](https://skillicons.dev/icons?i=docker,linux\&theme=dark)" />
 
-<sub>CONTAINER SECURITY</sub>
+\<sub>INFRASTRUCTURE / SECURITY\</sub>
 
-</td>
-</tr>
+\</td>
+\</tr>
 
-<tr>
-<td width="60%" valign="top">
+\<tr> \<td width="60%" valign="top">
 
-### 02 / AegisAI
+\<sub>02   /   LOCAL AI\</sub>
+
+# AegisAI
 
 **Local AI-assisted security assessment**
 
@@ -154,30 +132,30 @@ An experimental security assessment project built around local AI processing.
 
 It combines deterministic security checks, evidence-backed findings, and AI-assisted analysis. The central idea is simple: findings should be grounded in actual evidence rather than generated assumptions.
 
-**Focus areas**
+**FOCUS AREAS**
 
 `Python` `Local AI` `Ollama` `Security Analysis` `RAG`
 
-<br/>
+\<br/>
 
-<a href="https://github.com/Aymen-Zahmoul/AegisAi">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-A855F7?style=flat-square&logo=github&logoColor=080A12" />
-</a>
+\<a href="[https://github.com/Aymen-Zahmoul/AegisAi](https://github.com/Aymen-Zahmoul/AegisAi)">\<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=080A12](https://img.shields.io/badge/EXPLORE_PROJECT-A855F7?style=for-the-badge\&logo=github\&logoColor=080A12)" />\</a>
 
-</td>
-<td width="40%" valign="middle" align="center">
+\</td>
+\<td width="40%" valign="middle" align="center">
 
-<img src="https://skillicons.dev/icons?i=python,sqlite&theme=dark" width="150"/>
+\<img src="[https://skillicons.dev/icons?i=python,sqlite&theme=dark](https://skillicons.dev/icons?i=python,sqlite\&theme=dark)" />
 
-<sub>LOCAL AI / SECURITY</sub>
+\<sub>AI / SECURITY\</sub>
 
-</td>
-</tr>
+\</td>
+\</tr>
 
-<tr>
-<td width="60%" valign="top">
+\<tr>
+\<td width="60%" valign="top">
 
-### 03 / Google Classroom MCP
+\<sub>03   /   AI INTEGRATION\</sub>
+
+# Google Classroom MCP
 
 **Bringing educational data into AI workflows**
 
@@ -185,100 +163,85 @@ A read-only Google Classroom integration built around the Model Context Protocol
 
 It explores how AI assistants can interact with external services through structured tools, making classroom information accessible within an AI workflow.
 
-**Focus areas**
+**FOCUS AREAS**
 
 `MCP` `APIs` `AI Integration` `TypeScript`
 
-<br/>
+\<br/>
 
-<a href="https://github.com/Aymen-Zahmoul/google-classroom-mcp">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00E5FF?style=flat-square&logo=github&logoColor=080A12" />
-</a>
+\<a href="[https://github.com/Aymen-Zahmoul/google-classroom-mcp](https://github.com/Aymen-Zahmoul/google-classroom-mcp)">\<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=080A12](https://img.shields.io/badge/EXPLORE_PROJECT-00E5FF?style=for-the-badge\&logo=github\&logoColor=080A12)" />\</a>
 
-</td>
-<td width="40%" valign="middle" align="center">
+\</td>
+\<td width="40%" valign="middle" align="center">
 
-<img src="https://skillicons.dev/icons?i=typescript,nodejs&theme=dark" width="150"/>
+\<img src="[https://skillicons.dev/icons?i=typescript,nodejs&theme=dark](https://skillicons.dev/icons?i=typescript,nodejs\&theme=dark)" />
 
-<sub>AI / TOOL INTEGRATION</sub>
+\<sub>AI / TOOL INTEGRATION\</sub>
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<div align="center">
-
-<sub>04 &nbsp; / &nbsp; CREDENTIALS</sub>
+\<h2 align="left">\<code>04 / CREDENTIALS\</code>\</h2>
 
 # Certifications.
 
-</div>
-
-| Certification | Organization | Status |
-|:---|:---|:---|
-| CCNA 1 | Cisco | Completed |
-| CCNA 2 | Cisco | Completed |
-| NSE 1 | Fortinet | Completed |
+| CERTIFICATION | ORGANIZATION |   STATUS  |
+| :------------ | :----------: | :-------: |
+| Cisco CCNA 1  |     Cisco    | Completed |
+| Cisco CCNA 2  |     Cisco    | Completed |
+| NSE 1         |   Fortinet   | Completed |
 
 ---
 
-<div align="center">
-
-<sub>05 &nbsp; / &nbsp; CURRENT INTERESTS</sub>
+\<h2 align="left">\<code>05 / CURRENT DIRECTION\</code>\</h2>
 
 # What I'm exploring.
 
-</div>
-
 My current learning direction revolves around a few interconnected areas:
 
-| Area | Direction |
-|:---|:---|
-| Cybersecurity | Infrastructure assessment, system security, automation |
-| Cloud | Cloud architecture, deployment, and security |
-| AI Engineering | Local models, agent architecture, MCP |
-| Software Engineering | Better architecture, maintainability, and tooling |
-| Systems | Linux, networking, containers, and operating systems |
+| AREA                 | DIRECTION                                              |
+| :------------------- | :----------------------------------------------------- |
+| Cybersecurity        | Infrastructure assessment, system security, automation |
+| Cloud                | Cloud architecture, deployment, and security           |
+| AI Engineering       | Local models, agent architecture, MCP                  |
+| Software Engineering | Better architecture, maintainability, and tooling      |
+| Systems              | Linux, networking, containers, and operating systems   |
 
 I prefer project-driven learning: understand the fundamentals, build a working implementation, test its limitations, and improve it.
 
 ---
 
-<div align="center">
-
-<sub>06 &nbsp; / &nbsp; GITHUB ACTIVITY</sub>
+\<h2 align="left">\<code>06 / GITHUB ACTIVITY\</code>\</h2>
 
 # Work in progress.
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aymen-Zahmoul&bg_color=080A12&color=00E5FF&line=A855F7&point=00E5FF&area=true&area_color=101B35&hide_border=true&custom_title=Contribution%20Activity" />
+\<div align="center">
 
-</div>
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Aymen-Zahmoul&bg_color=080A12&color=00E5FF&line=A855F7&point=00E5FF&area=true&area_color=101B35&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY](https://github-readme-activity-graph.vercel.app/graph?username=Aymen-Zahmoul\&bg_color=080A12\&color=00E5FF\&line=A855F7\&point=00E5FF\&area=true\&area_color=101B35\&hide_border=true\&custom_title=CONTRIBUTION%20ACTIVITY)" />
+
+\</div>
 
 ---
 
-<div align="center">
-
-<sub>07 &nbsp; / &nbsp; CONTACT</sub>
+\<h2 align="left">\<code>07 / CONTACT\</code>\</h2>
 
 # Find me elsewhere.
 
 I'm always interested in good engineering discussions, interesting technical projects, and opportunities to learn from people building useful things.
 
-<br/>
+\<div align="center">
 
-<a href="https://github.com/Aymen-Zahmoul">
-<img src="https://img.shields.io/badge/GitHub-Aymen--Zahmoul-101B35?style=for-the-badge&logo=github&logoColor=00E5FF" />
-</a>
+\<a href="[https://github.com/Aymen-Zahmoul](https://github.com/Aymen-Zahmoul)">\<img src="[https://img.shields.io/badge/GITHUB-AYMEN--ZAHMOUL-101B35?style=for-the-badge&logo=github&logoColor=00E5FF](https://img.shields.io/badge/GITHUB-AYMEN--ZAHMOUL-101B35?style=for-the-badge\&logo=github\&logoColor=00E5FF)" />\</a>
 
-<br/><br/>
+\<br/>\<br/>
 
-<sub>BUILD WITH INTENTION. UNDERSTAND THE DETAILS. KEEP GOING.</sub>
+\<sub>BUILD WITH INTENTION. UNDERSTAND THE DETAILS. KEEP GOING.\</sub>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=90&section=footer&color=0:17112B,50:101B35,100:080A12" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=100&section=footer&color=0:17112B,50:101B35,100:080A12](https://capsule-render.vercel.app/api?type=rect\&height=100\&section=footer\&color=0:17112B,50:101B35,100:080A12)" />
 
-</div>
-
+\</div>
