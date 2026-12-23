@@ -1,124 +1,143 @@
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080A12,45:101B35,100:6D28D9&text=AYMEN%20ZAHMOUL&fontColor=00E5FF&fontSize=55&fontAlignY=45&desc=CYBERSECURITY%20%2F%20CLOUD%20%2F%20AI&descAlignY=65&descSize=16&animation=fadeIn" width="100%" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A12,50:24104A,100:00E5FF&height=200&section=header&text=AYMEN%20ZAHMOUL&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=twinkling"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=CYBERSECURITY+%2F+CLOUD+ENGINEERING;SOFTWARE+DEVELOPMENT+%2F+AI+AGENTS;NETWORKING+%2F+INFRASTRUCTURE;BREAK+ASSUMPTIONS.+BUILD+SYSTEMS."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&repeat=true&width=650&lines=Building+secure+systems.;Exploring+cloud+infrastructure.;Experimenting+with+local+AI.;Learning.+Building.+Improving." />
 
 <br/>
 
-<img src="https://img.shields.io/badge/CYBERSECURITY-00E5FF?style=for-the-badge&labelColor=080A12"/>
-<img src="https://img.shields.io/badge/CLOUD-A855F7?style=for-the-badge&labelColor=080A12"/>
-<img src="https://img.shields.io/badge/AI%20%26%20MCP-FF2E88?style=for-the-badge&labelColor=080A12"/>
+<img src="./assets/cyber-dragon.gif" width="190" alt="Cyber dragon" />
+
+<br/>
+
+<a href="https://github.com/Aymen-Zahmoul">
+  <img src="https://img.shields.io/badge/GITHUB-AYMEN--ZAHMOUL-080A12?style=for-the-badge&logo=github&logoColor=00E5FF" />
+</a>
+<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY%20%2B%20CLOUD-080A12?style=for-the-badge&logo=protonvpn&logoColor=A855F7" />
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-080A12?style=for-the-badge&logo=githubactions&logoColor=00E5FF" />
 
 </div>
 
 ---
 
-<h2 align="center">01 / WHO AM I</h2>
+### `01 // WHOAMI`
 
-Computer Engineering student specializing in **Cybersecurity & Cloud Computing**.
+```bash
+┌──(aymen㉿portfolio)-[~]
+└─$ whoami
 
-Interested in software engineering, network infrastructure, AI agents, LLMs, MCP and building practical security tools.
+Computer Engineering Student
+Cybersecurity | Cloud Computing | AI
 
-I enjoy understanding systems from the inside out: how they're built, how they communicate, and how to secure them.
+└─$ cat mission.txt
 
-> Break assumptions. Build systems.
+Understand the systems.
+Secure the infrastructure.
+Build tools that solve real problems.
+```
 
----
+I'm interested in the intersection of **cybersecurity, cloud infrastructure, and artificial intelligence**. I enjoy understanding how systems work, building software, and turning technical ideas into practical projects.
 
-<h2 align="center">02 / TECH STACK</h2>
+<img src="./assets/cyber-dragon.gif" width="110" align="right" alt="Cyber dragon" />
 
-<div align="center">
+### `02 // TECH ARSENAL`
 
-**PROGRAMMING**
+**LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,sql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,sql&theme=dark" />
 
-**FRONTEND & DEVELOPMENT**
+**DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=react,html,css,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,git,github,vscode&theme=dark" />
 
 **SYSTEMS & INFRASTRUCTURE**
 
-<img src="https://skillicons.dev/icons?i=linux,docker,bash&theme=dark"/>
-
-</div>
+<img src="https://skillicons.dev/icons?i=linux,docker,bash,aws&theme=dark" />
 
 ---
 
-<h2 align="center">03 / CERTIFICATIONS</h2>
+### `03 // SELECTED PROJECTS`
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/CISCO-CCNA%201-00ADEF?style=for-the-badge&logo=cisco"/>
-<img src="https://img.shields.io/badge/CISCO-CCNA%202-00ADEF?style=for-the-badge&logo=cisco"/>
-<img src="https://img.shields.io/badge/FORTINET-NSE%201-EE3124?style=for-the-badge&logo=fortinet"/>
+**◈ DockSentry**
 
-</div>
+Docker security assessment.
 
----
+A tool focused on analyzing Docker configurations and identifying security weaknesses through rule-based checks and reporting.
 
-<h2 align="center">04 / FEATURED PROJECTS</h2>
+[→ EXPLORE REPOSITORY](https://github.com/Aymen-Zahmoul/docksentry)
 
-<div align="center">
+</td>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Aymen-Zahmoul/docksentry">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul&repo=docksentry&theme=transparent&hide_border=true&title_color=00E5FF"/>
-</a>
+**◈ AegisAI**
 
-<a href="https://github.com/Aymen-Zahmoul/AegisAi">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul&repo=AegisAi&theme=transparent&hide_border=true&title_color=A855F7"/>
-</a>
+Local AI-powered security assessment.
 
-<a href="https://github.com/Aymen-Zahmoul/google-classroom-mcp">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Aymen-Zahmoul&repo=google-classroom-mcp&theme=transparent&hide_border=true&title_color=FF2E88"/>
-</a>
+An experimental project combining deterministic security checks, evidence-based findings, and local AI-assisted analysis.
 
-</div>
+[→ EXPLORE REPOSITORY](https://github.com/Aymen-Zahmoul/AegisAi)
 
-**DOCKSENTRY** — Docker security auditing, configuration analysis and security reporting.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**AEGISAI** — Local AI-powered infrastructure security assessment with evidence-backed findings.
+**◈ Google Classroom MCP**
 
-**GOOGLE CLASSROOM MCP** — MCP integration connecting AI assistants with Google Classroom.
+MCP integration.
 
----
+A read-only Google Classroom integration designed to expose classroom information to AI assistants through the Model Context Protocol.
 
-<h2 align="center">05 / GITHUB TELEMETRY</h2>
+[→ EXPLORE REPOSITORY](https://github.com/Aymen-Zahmoul/google-classroom-mcp)
 
-<div align="center">
+</td>
+<td width="50%" valign="top">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Aymen-Zahmoul&show_icons=true&hide_border=true&bg_color=080A12&title_color=00E5FF&text_color=FFFFFF&icon_color=A855F7"/>
+**◈ What's next?**
 
-<br/>
+More experiments in cybersecurity, cloud infrastructure, automation, and AI.
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aymen-Zahmoul&layout=compact&hide_border=true&bg_color=080A12&title_color=00E5FF&text_color=FFFFFF"/>
+</td>
+</tr>
+</table>
 
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aymen-Zahmoul&bg_color=080A12&color=00E5FF&line=A855F7&point=FF2E88&area=true&hide_border=true"/>
-
-</div>
+<img src="./assets/cyber-dragon.gif" width="100" alt="Cyber dragon" />
 
 ---
 
-<h2 align="center">06 / CURRENTLY EXPLORING</h2>
+### `04 // CERTIFICATIONS`
+
+| Certification | Status |
+|:---|:---|
+| Cisco CCNA 1 | Completed |
+| Cisco CCNA 2 | Completed |
+| Fortinet NSE 1 | Completed |
+
+---
+
+### `05 // CURRENT TRANSMISSION`
 
 ```text
-> Cloud Infrastructure & Security
-> AI Agents & MCP Architecture
-> Linux & Containerization
-> Cybersecurity Tool Development
-> Software Architecture
+[01] Deepening cybersecurity foundations
+[02] Exploring cloud and infrastructure security
+[03] Building practical AI-powered tools
+[04] Learning by experimenting and shipping projects
 ```
-
----
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=THINK+BEYOND+LIMITS.;BUILD+WITH+PURPOSE.;SECURE+BY+DESIGN."/>
+<img src="./assets/cyber-dragon.gif" width="165" alt="Cyber dragon" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:24104A,100:080A12&height=110&section=footer"/>
+**THE SYSTEM IS NEVER FINISHED.**
+
+*Stay curious. Build relentlessly. Secure everything.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:101B35,100:080A12&height=110&section=footer" width="100%" />
 
 </div>
