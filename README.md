@@ -1,22 +1,14 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=250&color=0:080A12,45:101B35,100:17112B&text=AYMEN%20ZAHMOUL&fontColor=00E5FF&fontSize=64&fontAlignY=43&fontFamily=Monoton&desc=COMPUTER%20ENGINEERING%20%2F%20CYBERSECURITY%20%2F%20CLOUD&descSize=13&descAlignY=68&animation=fadeIn" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1200&color=00E5FF&center=true&vCenter=true&repeat=true&width=700&height=40&lines=Building+things+worth+understanding.;Security+is+a+property+of+the+whole+system.;Exploring+the+space+between+software+and+infrastructure.;Curiosity%2C+engineering%2C+and+continuous+iteration" alt="Introduction" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/GITHUB-080A12?style=for-the-badge&logo=github&logoColor=00E5FF" /> <img src="https://img.shields.io/badge/CYBERSECURITY-080A12?style=for-the-badge&logo=protonvpn&logoColor=00E5FF" /> <img src="https://img.shields.io/badge/CLOUD-080A12?style=for-the-badge&logo=icloud&logoColor=A855F7" /> <img src="https://img.shields.io/badge/AI-080A12?style=for-the-badge&logo=openai&logoColor=A855F7" />
-
-<br/><br/>
-
-`COMPUTER ENGINEERING STUDENT` · `ENICARTHAGE` · `TUNISIA`
+<img width="100%" src="./assets/header.svg" alt="Aymen Zahmoul: a moonlit pagoda with falling sakura petals" />
 
 </div>
 
+`COMPUTER ENGINEERING STUDENT` · `ENICARTHAGE` · `TUNISIA`
+
 ---
+
+<img align="left" width="70" src="./assets/rail.svg" alt="" />
 
 <h2 align="left"><code>01 / PROFILE</code></h2>
 
@@ -40,6 +32,8 @@ I don't particularly enjoy learning technologies just to collect them. I'd rathe
 |  05 | Building practical developer and security tools        |
 
 ---
+
+<br clear="left" />
 
 <h2 align="left"><code>02 / TECHNICAL LANDSCAPE</code></h2>
 
@@ -116,7 +110,7 @@ The idea is to make infrastructure security checks more accessible through struc
 <br/>
 
 <a href="https://github.com/Aymen-Zahmoul/docksentry">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=080A12" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-F2A9C2?style=for-the-badge&logo=github&logoColor=090D1A" />
 </a>
 
 </td>
@@ -149,7 +143,7 @@ It combines deterministic security checks, evidence-backed findings, and AI-assi
 <br/>
 
 <a href="https://github.com/Aymen-Zahmoul/AegisAi">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-A855F7?style=for-the-badge&logo=github&logoColor=080A12" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-D9DDF5?style=for-the-badge&logo=github&logoColor=090D1A" />
 </a>
 
 </td>
@@ -182,7 +176,7 @@ It explores how AI assistants can interact with external services through struct
 <br/>
 
 <a href="https://github.com/Aymen-Zahmoul/google-classroom-mcp">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=080A12" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-F2A9C2?style=for-the-badge&logo=github&logoColor=090D1A" />
 </a>
 
 </td>
@@ -234,7 +228,7 @@ I prefer project-driven learning: understand the fundamentals, build a working i
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aymen-Zahmoul&bg_color=080A12&color=00E5FF&line=A855F7&point=00E5FF&area=true&area_color=101B35&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aymen-Zahmoul&bg_color=090D1A&color=F2A9C2&line=D9DDF5&point=F2A9C2&area=true&area_color=171B35&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
 
 </div>
 
@@ -249,13 +243,13 @@ I'm always interested in good engineering discussions, interesting technical pro
 <div align="center">
 
 <a href="https://github.com/Aymen-Zahmoul">
-<img src="https://img.shields.io/badge/GITHUB-AYMEN--ZAHMOUL-101B35?style=for-the-badge&logo=github&logoColor=00E5FF" />
+<img src="https://img.shields.io/badge/GITHUB-AYMEN--ZAHMOUL-171B35?style=for-the-badge&logo=github&logoColor=F2A9C2" />
 </a>
 <a href="https://www.linkedin.com/in/aymen-zahmoul-58a561382">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-101B35?style=for-the-badge&logo=linkedin&logoColor=00E5FF" />
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-171B35?style=for-the-badge&logo=linkedin&logoColor=F2A9C2" />
 </a>
 <a href="mailto:aymenzh01@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-21143A?style=for-the-badge&logo=gmail&logoColor=A855F7" />
+<img src="https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-38243F?style=for-the-badge&logo=gmail&logoColor=D9DDF5" />
 </a>
 
 <br/><br/>
@@ -268,6 +262,6 @@ I'm always interested in good engineering discussions, interesting technical pro
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=110&section=footer&color=0:080A12,50:21143A,100:101B35" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=110&section=footer&color=0:090D1A,50:38243F,100:171B35" />
 
 </div>
